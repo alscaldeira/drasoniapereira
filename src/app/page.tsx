@@ -15,7 +15,7 @@ export default function Home() {
         <Reveal>
           <div className="relative aspect-[4/5] rounded-2xl overflow-hidden border border-rose">
             <Image
-              src="/images/dra-sonia-pereira.jpg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/dra-sonia-pereira.jpg`}
               alt="Dra. Sônia Pereira"
               fill
               className="object-cover"
